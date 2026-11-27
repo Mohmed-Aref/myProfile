@@ -14,3 +14,6 @@ Create a public repository named `myProfile` and upload the contents of this dir
 - `js/main.js`: language, theme, navigation and project filtering.
 
 Project visuals are abstract illustrations, not actual application screenshots. Projects without supplied public URLs link to the contact section. No CV or certificate images are included because none were supplied. The WhatsApp number, email and Instagram handle are public when deployed; review before publishing.
+
+## Version 2
+Interactive terminal, quick navigation (Ctrl+K), project detail dialogs, skill filters and WhatsApp project brief. No backend required.
